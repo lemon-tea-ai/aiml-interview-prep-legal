@@ -1,0 +1,16 @@
+# AI ML Prep: Interview Practice
+
+> AI ML Prep is an iPhone app for machine learning interviews. Its free five-minute fraud review case has a public prompt and a worked example. The full app library contains 133 concept questions and 94 system design cases across 11 domains.
+
+## Practice and guides
+
+- [Product and browser practice](https://lemon-tea-ai.github.io/aiml-interview-prep-legal/): Try the prompt, compare your reasoning, and see the app screens.
+- [ML system design interview field guide](https://lemon-tea-ai.github.io/aiml-interview-prep-legal/ml-system-design-interview-guide/): A five-minute rehearsal for framing a decision, setting a baseline, evaluating a model, and defending a tradeoff.
+- [Worked fraud review queue](https://lemon-tea-ai.github.io/aiml-interview-prep-legal/fraud-review-queue/): The source for the illustrative 500-review example, precision and recall calculations, delayed labels, and a 250-review follow-up.
+
+## Product information
+
+- [Apple App Store](https://apps.apple.com/us/app/ai-ml-prep-interview-practice/id6760281969): Current release, compatibility, and regional purchase information.
+- [App support](https://lemon-tea-ai.github.io/aiml-interview-prep-legal/support/): Practice, purchase restoration, microphone access, and support contact.
+- [Privacy policy](https://lemon-tea-ai.github.io/aiml-interview-prep-legal/privacy/)
+- [Terms of service](https://lemon-tea-ai.github.io/aiml-interview-prep-legal/terms/)
